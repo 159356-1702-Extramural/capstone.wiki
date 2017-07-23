@@ -8,3 +8,4 @@
 
 ## Git
 [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
+[Mastering Issues](https://guides.github.com/features/issues/)
