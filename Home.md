@@ -20,3 +20,5 @@ To run coverage report run: `npm run cover` (NB: this also runs the unit tests)
 [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 
 [Mastering Issues](https://guides.github.com/features/issues/)
+
+[Git Workflow](https://guides.github.com/introduction/flow/)
