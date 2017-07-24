@@ -1,10 +1,14 @@
-# Testing
+### Index
+* [Testing](#testing) 
+* [Interesting Links](#interesting-links)
+
+# <a name="testing"></a>Testing
 
 To run unit tests locally run: `npm test`
 
 To run coverage report run: `npm run cover` (NB: this also runs the unit tests)
 
-# Interesting links
+# <a name="interesting-links"></a>Interesting links
 
 ## Node
 [Nodeschool](https://nodeschool.io/)
