@@ -12,6 +12,7 @@ To run coverage report run: `npm run cover` (NB: this also runs the unit tests)
 
 ## Node
 [Nodeschool](https://nodeschool.io/)
+[Debugging Node](https://nodejs.org/en/docs/guides/debugging-getting-started/)
 
 ## Game development
 [Creating a multiplayer game with Node.js](http://rubentd.com/blog/creating-a-multiplayer-game-with-node-js/)
