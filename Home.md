@@ -24,3 +24,4 @@ To run coverage report run: `npm run cover` (NB: this also runs the unit tests)
 
 ## Other
 * [JS Style Guide](https://github.com/airbnb/javascript/tree/es5-deprecated/es5)
+* [Semantic Versioning](http://semver.org/)
