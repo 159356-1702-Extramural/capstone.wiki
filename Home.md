@@ -10,6 +10,7 @@ To run unit tests and coverage tests locally run: `npm test`
 You can have this run automatically every time you save a file by running: `npm run test:watch`
 
 Test framework is [AVA](https://github.com/avajs/ava)
+
 Coverage Tool is [Istanbul](https://istanbul.js.org/) - using the [NYC](https://github.com/istanbuljs/nyc) wrapper so it plays nice with AVA.
 
 # <a name="workflow">Workflow</a>
