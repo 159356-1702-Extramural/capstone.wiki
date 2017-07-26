@@ -1,12 +1,29 @@
 ### Index
 * [Testing](#testing) 
 * [Interesting Links](#interesting-links)
+* [Workflow](#workflow)
 
 # <a name="testing"></a>Testing
 
-To run unit tests locally run: `npm test`
+To run unit tests and coverage tests locally run: `npm test`
 
-To run coverage report run: `npm run cover` (NB: this also runs the unit tests)
+You watch this running continuously every time you save a file run: `npm run test:watch`
+
+Test framework is [AVA](https://github.com/avajs/ava)
+Coverage Tool is [Istanbul](https://istanbul.js.org/) - using the [NYC](https://github.com/istanbuljs/nyc) wrapper so it plays nice with AVA.
+
+# <a name="workflow">Workflow</a>
+
+1. When making an update create a branch from master. Call it something sensible: eg. `feature/login_screens` or `bugfix/fix_typo_on_tutorial`
+2. Do your development on the new branch you've created
+3. Commit your changes and push the branch up to Github
+4. Log into Github and create a pull request
+5. Check Travis-CI for any error
+6. Accept the pull request to merge into master
+7. Updating master will trigger an automatic deployment
+
+* [Travis-CI](https://travis-ci.org/159356-1702-Extramural/capstone)
+* [Coveralls](https://coveralls.io/github/159356-1702-Extramural/capstone)
 
 # <a name="interesting-links"></a>Interesting links
 
