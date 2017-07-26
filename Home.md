@@ -13,6 +13,10 @@ Test framework is [AVA](https://github.com/avajs/ava)
 
 Coverage Tool is [Istanbul](https://istanbul.js.org/) - using the [NYC](https://github.com/istanbuljs/nyc) wrapper so it plays nice with AVA.
 
+Hosting is [Heroku](https://www.heroku.com/)
+
+URL of project is: [https://capstone-settlers.herokuapp.com/](https://capstone-settlers.herokuapp.com/)
+
 # <a name="workflow">Workflow</a>
 
 1. When making an update create a branch from master. Call it something sensible: eg. `feature/login_screens` or `bugfix/fix_typo_on_tutorial`
