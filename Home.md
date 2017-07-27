@@ -1,7 +1,9 @@
 ### Index
 * [Testing](#testing) 
-* [Interesting Links](#interesting-links)
+* [Logging](#logging)
 * [Workflow](#workflow)
+* [Interesting Links](#interesting-links)
+
 
 # <a name="testing"></a>Testing
 
@@ -16,6 +18,12 @@ Coverage Tool is [Istanbul](https://istanbul.js.org/) - using the [NYC](https://
 Hosting is [Heroku](https://www.heroku.com/)
 
 URL of project is: [https://capstone-settlers.herokuapp.com/](https://capstone-settlers.herokuapp.com/)
+
+# <a name="logging">Logging</a>
+
+Logging is using [Winston](https://github.com/winstonjs/winston)
+
+Server logs can be accessed through Heroku using the 'More' dropdown.
 
 # <a name="workflow">Workflow</a>
 
