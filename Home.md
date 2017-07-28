@@ -39,6 +39,8 @@ Server logs can be accessed through Heroku using the 'More' dropdown.
 * [Travis-CI](https://travis-ci.org/159356-1702-Extramural/capstone)
 * [Coveralls](https://coveralls.io/github/159356-1702-Extramural/capstone)
 
+If Heroku doesn't auto deploy you can log into Heroku and manually deploy. 
+
 # <a name="interesting-links"></a>Interesting links
 
 ## Node
