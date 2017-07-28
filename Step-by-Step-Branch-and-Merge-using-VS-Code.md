@@ -1,4 +1,5 @@
 # In Visual Studio Code
+(https://code.visualstudio.com/Download)
 
 - Clone a repository (On the welcome screen)
   - go to capstone project on git hub and copy the url
