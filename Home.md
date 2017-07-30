@@ -1,9 +1,13 @@
 ### Index
+* [Team Meetings](#meetings)
 * [Testing](#testing) 
 * [Logging](#logging)
 * [Workflow](#workflow)
 * [Interesting Links](#interesting-links)
 
+# <a name="meetings">Meetings</a>
+
+On Monday, Wednesday, Saturday at 9pm
 
 # <a name="testing"></a>Testing
 
