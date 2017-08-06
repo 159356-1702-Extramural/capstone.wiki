@@ -3,6 +3,7 @@
 * [Testing](#testing) 
 * [Logging](#logging)
 * [Workflow](#workflow)
+* [File Structure](#file_structure)
 * [Interesting Links](#interesting-links)
 
 # <a name="meetings">Meetings</a>
@@ -44,6 +45,25 @@ Server logs can be accessed through Heroku using the 'More' dropdown.
 * [Coveralls](https://coveralls.io/github/159356-1702-Extramural/capstone)
 
 If Heroku doesn't auto deploy you can log into Heroku and manually deploy. 
+
+# <a name="file_structure">File Structure</a>
+
+Basic file structure (feel free to improve this if you have any ideas)
+
+```
+root
+|-- app            // Server Side Code
+|   |-- game       // Game logic
+|   +-- views      // HTML templates
+|
+|-- tests          // Test Files
+|
++-- public         // Front end assets and scripts
+    |-- css
+    |-- images
+    |-- fonts
+    +-- js
+```
 
 # <a name="interesting-links"></a>Interesting links
 
