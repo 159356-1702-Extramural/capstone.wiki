@@ -39,7 +39,7 @@ Submitter:
 4. Log into Github and create a pull request
 5. Check Travis-CI for any error
 
-Reviewer
+Reviewer:
 1. Pull the dev branch to your local copy
 2. Review the code and test it works as expected
 3. Accept the pull request to merge into master
