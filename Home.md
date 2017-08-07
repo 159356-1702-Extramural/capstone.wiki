@@ -32,7 +32,7 @@ Server logs can be accessed through Heroku using the 'More' dropdown.
 
 # <a name="workflow">Workflow</a>
 
-Submitter:
+Developer:
 1. When making an update create a branch from master. Call it something sensible: eg. `feature/login_screens` or `bugfix/fix_typo_on_tutorial`
 2. Do your development on the new branch you've created
 3. Commit your changes and push the branch up to Github
