@@ -32,14 +32,19 @@ Server logs can be accessed through Heroku using the 'More' dropdown.
 
 # <a name="workflow">Workflow</a>
 
+Submitter:
 1. When making an update create a branch from master. Call it something sensible: eg. `feature/login_screens` or `bugfix/fix_typo_on_tutorial`
 2. Do your development on the new branch you've created
 3. Commit your changes and push the branch up to Github
 4. Log into Github and create a pull request
 5. Check Travis-CI for any error
-6. Accept the pull request to merge into master
-7. Updating master will trigger an automatic deployment
-8. Tag the merge commit with a release number
+
+Reviewer
+1. Pull the dev branch to your local copy
+2. Review the code and test it works as expected
+3. Accept the pull request to merge into master
+4. Updating master will trigger an automatic deployment
+5. Tag the merge commit with a release number
 
 * [Travis-CI](https://travis-ci.org/159356-1702-Extramural/capstone)
 * [Coveralls](https://coveralls.io/github/159356-1702-Extramural/capstone)
