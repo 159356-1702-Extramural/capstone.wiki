@@ -69,7 +69,7 @@ root
     |-- fonts
     +-- js
 ```
-### Commit Messages'
+### Commit Messages
 In general, please follow the points below;
 
 1. Separate subject from body with a blank line
