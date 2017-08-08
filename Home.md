@@ -49,7 +49,22 @@ Reviewer:
 * [Travis-CI](https://travis-ci.org/159356-1702-Extramural/capstone)
 * [Coveralls](https://coveralls.io/github/159356-1702-Extramural/capstone)
 
-If Heroku doesn't auto deploy you can log into Heroku and manually deploy. 
+If Heroku doesn't auto deploy you can log into Heroku and manually deploy.
+
+### Commit Messages
+In general, please follow the points below;
+
+1. Separate subject from body with a blank line
+2. Limit the subject line to 50 characters
+3. Capitalize the subject line
+4. Do not end the subject line with a period
+5. Use the imperative mood in the subject line
+6. Wrap the body at 72 characters
+7. Use the body to explain what and why vs. how
+
+The reasoning here is that it allows us to get an instant overview of a commit via one-line, and if we need more detail then the body gives us that. Good commit messages are essential.
+
+See more here; [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
 # <a name="file_structure">File Structure</a>
 
@@ -69,21 +84,6 @@ root
     |-- fonts
     +-- js
 ```
-### Commit Messages
-In general, please follow the points below;
-
-1. Separate subject from body with a blank line
-2. Limit the subject line to 50 characters
-3. Capitalize the subject line
-4. Do not end the subject line with a period
-5. Use the imperative mood in the subject line
-6. Wrap the body at 72 characters
-7. Use the body to explain what and why vs. how
-
-The reasoning here is that it allows us to get an instant overview of a commit via one-line, and if we need more detail then the body gives us that. Good commit messages are essential.
-
-See more here; [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
-
 # <a name="interesting-links"></a>Interesting links
 
 ## Node
