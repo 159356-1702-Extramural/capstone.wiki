@@ -102,3 +102,4 @@ root
 * [JS Style Guide](https://github.com/airbnb/javascript/tree/es5-deprecated/es5)
 * [Semantic Versioning](http://semver.org/)
 * [Github labeling](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63)
+* [lighter Github Labeling](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63)
