@@ -42,10 +42,10 @@ Developer:
 Reviewer:
 1. Pull the dev branch to your local copy
 2. Review the code and test it works as expected
-3(a). Accept the pull request to merge into master
-3(b). Delete the merged branch by click on the delete branch button in the PR
-4. Updating master will trigger an automatic deployment
-5. Tag the merge commit with a release number
+3. Accept the pull request to merge into master
+4. Delete the merged branch by click on the delete branch button in the PR
+5. Updating master will trigger an automatic deployment
+6. Tag the merge commit with a release number
 
 * [Travis-CI](https://travis-ci.org/159356-1702-Extramural/capstone)
 * [Coveralls](https://coveralls.io/github/159356-1702-Extramural/capstone)
