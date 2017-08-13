@@ -36,8 +36,13 @@ Developer:
 1. When making an update create a branch from master. Call it something sensible: eg. `feature/login_screens` or `bugfix/fix_typo_on_tutorial`
 2. Do your development on the new branch you've created
 3. Commit your changes and push the branch up to Github
-4. Log into Github and create a pull request
-5. Check Travis-CI for any error
+4. If you have many commits in the PR, it may be preferable to squash those commits;
+    1. Run `git rebase -i <after-this-commit>`, where after-this-commit is the *earliest* commit you want to go back to.
+    2. This will then lead to an editor window showing a list of commits; the first line should start with "pick", leave this as is and replace "pick" with "squash" on the lines after this line.
+    3. When the editor is saved and closed `git` will do its stuff, if there are any issues it will inform you.
+    4. Once complete, you will need to force update your branch with `git push <branch> -f`
+5. Log into Github and create a pull request
+6. Check Travis-CI for any error
 
 Reviewer:
 1. Pull the dev branch to your local copy
