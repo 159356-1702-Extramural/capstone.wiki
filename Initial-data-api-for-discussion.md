@@ -37,9 +37,8 @@ They are in app/communal/{files.js}
   - 'turn_complete' _> send turn data to the server_
   - 'turn_resolution' _>receive previous turn data from server and new turn data_ 
 
-- has turn_data options of:
-  - board_data _> all board data used to render game_
-  - actions array _> array of action objects_
+- board_data _> all board data used to render game_
+- actions array _> array of action objects_
 
 ### The Action Object ###
 
