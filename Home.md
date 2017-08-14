@@ -36,6 +36,7 @@ Developer:
 1. When making an update create a branch from master. Call it something sensible: eg. `feature/login_screens` or `bugfix/fix_typo_on_tutorial`
 2. Do your development on the new branch you've created
 3. Commit your changes and push the branch up to Github
+    1. Merge the current master into your dev branch so the reviewer doesn't have to resolve any merge conflicts
 4. If you have many commits in the PR, it may be preferable to squash those commits;
     1. Run `git rebase -i <after-this-commit>`, where after-this-commit is the *earliest* commit you want to go back to.
     2. This will then lead to an editor window showing a list of commits; the first line should start with "pick", leave this as is and replace "**pick**" with "**squash**" on the lines after this line.
