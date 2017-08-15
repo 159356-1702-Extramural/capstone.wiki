@@ -3,11 +3,12 @@
 There are 3 parts to the data api allowing data to be transmitted without lots of added empty objects
 They are in app/communal/{files.js} 
 
-        function Data_package(){  
+	function Data_package(){  
             this.turn_type  = '';  
             this.board_data = null;  
-            this.actions    = [];  
-         }
+            this.actions    = [];
+            this.player_id  = -1;
+	}
   
 	function Action(){  
             this.action_type    = '';  
