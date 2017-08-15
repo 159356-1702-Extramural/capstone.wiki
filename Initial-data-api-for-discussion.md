@@ -40,6 +40,7 @@ They are in app/communal/{files.js}
 - board_data _> all board data used to render game_
 - actions array _> array of action objects_
 - player_id _> int holding current players id_
+
 ### The Action Object ###
 
 	created with: new Action();
