@@ -19,13 +19,12 @@ They are in app/communal/{files.js}
             this.boost_cards    = [];  
 	}
   
-
 	function Cards(){  
-	    this.brick  = 0;  
-	    this.wheat  = 0;  
-	    this.sheep  = 0;  
+            this.brick  = 0;  
+            this.wheat  = 0;  
+            this.sheep  = 0;  
 	    this.wood   = 0;  
-	    this.ore    = 0;  
+            this.ore    = 0;  
         }
 
 ### The Data_package object ###
@@ -40,7 +39,7 @@ They are in app/communal/{files.js}
 
 - board_data _> all board data used to render game_
 - actions array _> array of action objects_
-
+- player_id _> int holding current players id_
 ### The Action Object ###
 
 	created with: new Action();
