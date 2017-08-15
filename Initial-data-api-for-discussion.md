@@ -72,3 +72,32 @@ They are in app/communal/{files.js}
 	created with: new Cards();
 
 - keep identity of cards seperate for each action for checks and balances and to pass cards back cards on failure
+
+### Example ###
+
+    /**
+     * Data Package examples
+     */
+    
+    var Data_package = require('../app/shared/data_package.js');
+    var Action = require('../app/shared/action.js');
+    var Cards = require('../app/shared/cards.js');
+    
+    // Sending turn data to start a game
+
+    var data = new Data_package();
+    var action = new Action();
+    var cards = new Cards();
+
+    //add cards from dice roll
+    cards.addCard("sheep");
+    cards.addCard("wood");
+
+    //action here is resouce distribution
+    action.action_type = "resources";
+    action.cards = cards;
+
+    //packaged as resources and game board state
+    data.turn_type = 'new_turn_data';
+    data.board_data = []; // <-- Add board data here
+    data.add_actions(action);
