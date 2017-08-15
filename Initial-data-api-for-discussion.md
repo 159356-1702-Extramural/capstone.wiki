@@ -23,7 +23,7 @@ They are in app/communal/{files.js}
             this.brick  = 0;  
             this.wheat  = 0;  
             this.sheep  = 0;  
-	    this.wood   = 0;  
+            this.wood   = 0;  
             this.ore    = 0;  
         }
 
