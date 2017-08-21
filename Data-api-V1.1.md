@@ -1,31 +1,49 @@
-## Data api ##
+## Data api V1.1##
 
-There are 3 parts to the data api allowing data to be transmitted without lots of added empty objects
-They are in app/communal/{files.js} 
+https://drive.google.com/open?id=0B1fKre4H6ytGcEFkbGVJSTVrakU
 
-	function Data_package(){  
-            this.turn_type  = '';  
-            this.board_data = null;  
-            this.actions    = [];
-            this.player_id  = -1;
+
+### Server to Client ###
+There are 5 parts to the data api allowing data to be transmitted without lots of added empty objects
+Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so that it can be used in both directions 
+
+	function data_package(){  
+            this.turn_type  = '';    --> used after arriving at socket redirect package
+            this.Player     = null;  --> Player object. (different for each player)
+            this.Game_state = [];    --> all data used to create the next round
 	}
-  
+
+        function Player(){
+            this.id             = -1;  
+            this.name           = '';
+            this.color          = '';  
+            this.Actions        = [];  
+            this.score          = [];  
+            this.Cards          = new Cards(); 
+        }
+
 	function Action(){  
             this.action_type    = '';  
             this.action_result  = false;
-            this.action_data    = [];  
-            this.action_message = '';  
-            this.cards          = [];  
+            this.action_data    = [];   
             this.boost_cards    = [];  
 	}
   
 	function Cards(){  
-            this.brick  = 0;  
-            this.wheat  = 0;  
-            this.sheep  = 0;  
-            this.wood   = 0;  
-            this.ore    = 0;  
+            this.resource_cards     = {'sheep':0, ...}; // total cards player has for this round
+            this.dev_cards          = {'knight': 0, 'year_of_plenty': 0 ...};   
+            this.victory_pt_cards   = {'library':false, 'longest_road':false...};  
+            this.round_distribution = {'sheep':0, ...};  // carries resources distributed for the round (used for display purposes only)  
         }
+
+	function Game_state(){  
+            this.players_data   = {id:0, name:'string', points: 7, color: '#123456'},{;  
+            this.round_number   = 1;
+            this.board_setup    = []; //carries all board information  
+            this.road_nodes     = [];
+            this.build_nodes    = [];
+            this.dice_values    = [2,5];
+	}
 
 ### The Data_package object ###
 
@@ -37,10 +55,10 @@ They are in app/communal/{files.js}
   - 'turn_complete' _> send turn data to the server_
   - 'turn_resolution' _>receive previous turn data from server and new turn data_ 
 
-- board_data _> all board data used to render game_
-- actions array _> array of action objects_
-- player_id _> int holding current players id_
+- Player _> A player object_
+- Game_state _> Game state object to hold all game data_
 
+#### rewrite finished here for the night above is acurate #####
 ### The Action Object ###
 
 	created with: new Action();
