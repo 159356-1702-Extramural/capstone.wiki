@@ -65,8 +65,6 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
             this.players_data   = {id:0, name:'string', points: 7, color: '#123456'},{;  
             this.round_number   = 1;
             this.board_setup    = []; //carries all board information  
-            this.road_nodes     = [];
-            this.build_nodes    = [];
             this.dice_values    = [2,5];
 	}
 
@@ -114,12 +112,6 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
   - int      ->  0
 
 - board_setup
-  
-- road_nodes
-
-- city_nodes
-
-- settlement_nodes
 
 - dice_values
   - array  -> [1,5]
