@@ -17,16 +17,16 @@ There are 2 parts to the data api that transfers from client to server.  The act
 	created with: new Data_package();
 
 - data_type
-  - string i.e.
+  - string
     - 'setup_phase
     - 'turn_data'
     - _(add more here)_
 
 - player_id
-  - int i.e. 0
+  - int -> 0
 
 - Actions
-  - array ie [action, action, action...]
+  - array -> [action, action, action...]
 
 ### Server to Client ###
 There are 5 parts to the data api allowing data to be transmitted without lots of added empty objects
@@ -90,16 +90,16 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
 	created with: new Player();
 
 - id
-  - int      i.e. 0
+  - int      -> 0
 
 - name
-  - string   i.e. 'Craig'
+  - string   -> 'Craig'
 
 - color
-  - string   i.e. '#123456'
+  - string   -> '#123456'
 
 - score                 _> all score values for current player
-  - array    i.e. [{'total_points': 0, 'victory_points': 0, 'longest_road': false, 'largest_army': false}]
+  - array    -> [{'total_points': 0, 'victory_points': 0, 'longest_road': false, 'largest_army': false}]
 
 - Action                _> A player object_
 
@@ -108,10 +108,10 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
 ### The Game_state Object ###
 
 - players_data          _> data about all players to populate ui
-  - array  i.e. [{id:0,name:'Craig', points:4, color:'#123456'} , {id:1,name:'Barry', points:2, color:'#654321'} ...]
+  - array    ->  [{id:0,name:'Craig', points:4, color:'#123456'} , {id:1,name:'Barry', points:2, color:'#654321'} ...]
 
 - round_number
-  - int    i.e. 0
+  - int      ->  0
 
 - board_setup
   
@@ -122,7 +122,7 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
 - settlement_nodes
 
 - dice_values
-  - array  i.e. [1,5]
+  - array  -> [1,5]
 
 ### The Action Object ###
 
@@ -140,28 +140,28 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
     - ... __(add more here)__
 
 - action_result:  _> to tell client whether action in previous turn was successful_
-  - bool    i.e.  true
+  - bool    ->  true
 
 - action_data will vary depending on action_type
 
 - boost_cards  _> cards used to boost an action_
-  - array     i.e. ['sheep','sheep','lumber']  _> allows boost_cards.length to determine winner
+  - array     -> ['sheep','sheep','lumber']  _> allows boost_cards.length to determine winner
 
 ### The Cards Object ###
 
 	created with: new Cards();
 
 - resource_cards  _> these are all the cards in the Player object on the server side for use in the current turn
-  - array i.e. [{'sheep':2, 'lumber':0...}];
+  - array     -> [{'sheep':2, 'lumber':0...}];
 
 - dev_cards
-  - array i.e. [{'knight': 0, 'year_of_plenty':0,... }]
+  - array     ->  [{'knight': 0, 'year_of_plenty':0,... }]
 
 - victory_pt_cards
-  - array i.e. [{'longest_road':true, 'biggest_army: false, }]
+  - array     ->  [{'longest_road':true, 'biggest_army: false, }]
 
 - round_distribution  _> purely to show player which cards they receive this turn_
-  - array i.e. [{'sheep':2, 'lumber':0...}];
+  - array     ->  [{'sheep':2, 'lumber':0...}];
 
 ### Example ###
 
