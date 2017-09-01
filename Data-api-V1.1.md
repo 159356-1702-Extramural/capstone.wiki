@@ -49,7 +49,7 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
 
 	function Action(){  
             this.action_type    = '';  
-            this.action_result  = false;
+            this.action_result  = -1;
             this.action_data    = [];   
             this.boost_cards    = [];  
 	}
@@ -131,8 +131,8 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
     - 'road_building'
     - ... __(add more here)__
 
-- action_result:  _> to tell client whether action in previous turn was successful_
-  - bool    ->  true
+- action_result:  _> to tell client whether action in previous turn was successful (i.e. 0 = win, 1 = tie, 2 = loss)_
+  - int    ->  -1
 
 - action_data will vary depending on action_type
 
