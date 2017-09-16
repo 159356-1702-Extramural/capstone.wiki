@@ -8,7 +8,7 @@ _{url}/?fixedDice=true_
 
 Dice rolls are derived from the turn number.  The first turn after setup is turn 3 so the result of turn 3 dice roll is 8 which is worked out as __dice1 = dice1Array[3]__ _where dice1Array = [1,2,3,4,5,6]_ and __dice2 = 4__
 
-# 4 players
+# 4 players game state
 
 _{url}/?players=4_  
   * i.e. localhost:3000/?players=4
