@@ -16,6 +16,14 @@ _{url}/?players=4_
 
 players=4 sets max_players to 4 in game.js and the setupSequence to [0,1,2,3,3,2,1,0] in state_machine.js
 
+# Skip setup phase
+
+_{url}/?setup=skip_  
+  * i.e. localhost:3000/?setup=skip
+  * i.e. http://capstone-settlers.herokuapp.com/?setup=skip
+
+Lets testers skip the setup phase and have settlements setup with roads (can combine with players=4)
+
 # Combining parameters
 
-Parameters can be combined such as {url}/?fixedDice=true&players=4
+Parameters can be combined such as {url}/?fixedDice=true&players=4&setup=skip
