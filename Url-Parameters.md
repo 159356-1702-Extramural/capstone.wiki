@@ -24,6 +24,14 @@ _{url}/?setup=skip_
 
 Lets testers skip the setup phase and have settlements setup with roads (can combine with players=4)
 
+# Block the Robber
+
+_{url}/?robber=disabled_  
+  * i.e. localhost:3000/?robber=disabled
+  * i.e. http://capstone-settlers.herokuapp.com/?robber=disabled
+
+Lets testers block the robber from gameplay.  Any rolled 7 is replaced by an 8 (also increases number of 8's in game)
+
 # Combining parameters
 
-Parameters can be combined such as {url}/?fixedDice=true&players=4&setup=skip
+Parameters can be combined such as {url}/?fixedDice=true&players=4&setup=skip&robber=disabled
