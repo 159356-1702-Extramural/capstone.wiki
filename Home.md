@@ -24,6 +24,13 @@ Hosting is [Heroku](https://www.heroku.com/)
 
 URL of project is: [https://capstone-settlers.herokuapp.com/](https://capstone-settlers.herokuapp.com/)
 
+**In-game testing**
+
+Disable robber: Test with `{url:3000}/?robber=disabled`
+
+click through turns and you will see the rice roll [4,4] come up and a note in the backend console saying:
+"robber disabled, changing roll to 8"
+
 # <a name="logging">Logging</a>
 
 Logging is using [Winston](https://github.com/winstonjs/winston)
