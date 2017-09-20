@@ -32,6 +32,14 @@ _{url}/?robber=disabled_
 
 Lets testers block the robber from gameplay.  Any rolled 7 is replaced by an 8 (also increases number of 8's in game)
 
+# Starting game with resources
+
+_{url}/?startWithCards={int}_  
+  * i.e. localhost:3000/?startWithCards=4
+  * i.e. http://capstone-settlers.herokuapp.com/?startWithCards=20
+
+Lets testers start the game with cards in the hand and not keep receiving them each turn.  Doesn't interfere with game function (like trading)
+
 # Combining parameters
 
-Parameters can be combined such as {url}/?fixedDice=true&players=4&setup=skip&robber=disabled
+Parameters can be combined such as {url}/?fixedDice=true&players=4&setup=skip&robber=disabled$startWithCards=10
