@@ -47,7 +47,8 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
             this.turn_data      = [];
             this.turn_complete  = boolean 
             this.actions        = [];  
-            this.score          = {total_points: 0, victory_points: 0, longest_road: 0, largest_army: false};  
+            this.score          = {total_points: 0, victory_points: 0, longest_road: 0, largest_army: false};
+            this.trading        = {sheep: false, grain: false, brick: false, lumber: false, ore: false, three: false}  
             this.cards          = new Cards();
             this.round_distribution_cards = new Cards(); 
 
