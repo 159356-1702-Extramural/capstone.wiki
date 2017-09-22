@@ -41,10 +41,16 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
         function Player(){
             this.id             = -1;  
             this.name           = '';
-            this.color          = '';  
-            this.Actions        = [];  
-            this.score          = [];  
-            this.Cards          = new Cards(); 
+            this.socket         = socket;
+            
+            this.winner         = boolean;
+            this.turn_data      = [];
+            this.turn_complete  = boolean 
+            this.actions        = [];  
+            this.score          = {total_points: 0, victory_points: 0, longest_road: 0, largest_army: false};  
+            this.cards          = new Cards();
+            this.round_distribution_cards = new Cards(); 
+
         }
 
 	function Action(){  
