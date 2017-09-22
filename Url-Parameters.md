@@ -40,6 +40,14 @@ _{url}/?startWithCards={int}_
 
 Lets testers start the game with cards in the hand and not keep receiving them each turn.  Doesn't interfere with game function (like trading)
 
+# Fixing first card off the deck
+
+_{url}/?dev_card={monopoly|year_of_plenty|road_building|knight|chapel...}_  
+  * i.e. localhost:3000/?dev_card=great_hall
+  * i.e. http://capstone-settlers.herokuapp.com/?dev_card=library
+
+Lets testers start the game knowing the first development card that will be played.
+
 # Combining parameters
 
-Parameters can be combined such as {url}/?fixedDice=true&players=4&setup=skip&robber=disabled$startWithCards=10
+Parameters can be combined such as {url}/?fixedDice=true&players=4&setup=skip&robber=disabled&startWithCards=10&dev_card=monopoly
