@@ -39,7 +39,8 @@ Server logs can be accessed through Heroku using the 'More' dropdown.
 
 # <a name="workflow">Workflow</a>
 
-Developer:
+**Developer:**
+
 When working on anything you should never work in master, first checkout master with `git checkout master` and then create a new branch using `git checkout -b <branch-name>`. Call `<branch-name>` something sensible: eg. `feature/login_screens` or `bugfix/fix_typo_on_tutorial`
 
 When you have finished the work, commit your changes following the commit guide, and then checkout master with `git checkout master` - verify master is up to date with `git pull`, then checkout your work branch again.
@@ -58,7 +59,8 @@ To squash commits locally:
     3. When the editor is saved and closed `git` will do its stuff, if there are any issues it will inform you.
     4. Once complete, you will need to force update your branch with `git push <branch> -f` as this changes the commit history.
 
-Reviewer:
+**Reviewer:**
+
 1. Pull the dev branch to your local copy
 2. Review the code and test it works as expected
 3. Accept the pull request to merge into master using the "Squash and Merge" option
