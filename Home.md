@@ -26,7 +26,10 @@ URL of project is: [https://capstone-settlers.herokuapp.com/](https://capstone-s
 
 **In-game testing**
 
-Disable robber: Test with `{url:3000}/?robber=disabled`
+* Disable robber: Test with `{url:3000}/?robber=disabled`
+* Skip setup phase: `{url:3000}/?setup=skip`
+* Extra cards: `{url:3000}/?startWithCards=20`
+* Chain conditions with `&` eg, `{url:3000}/?startWithCards=20&setup=skip`
 
 click through turns and you will see the rice roll [4,4] come up and a note in the backend console saying:
 "robber disabled, changing roll to 8"
