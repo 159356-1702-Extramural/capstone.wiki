@@ -107,7 +107,7 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
 
 	created with: new Player();
 
-- id
+- id                   _> Players id number (also place id for game array)_
   - int      -> 0
 
 - name
@@ -115,10 +115,10 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
 
 - socket     _> A socket object_
 
--winner
+-winner               _> Set to true when required conditions met.. triggers end game functions_
   - boolean  => false
 
--turn_complete
+-turn_complete        _> Set to true when a player finishes turn_
   - boolean  => false
 
 -turn_data              _> holds all data for the current turn
@@ -130,13 +130,13 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
 - score                 _> all score values for current player
   - object    -> {'total_points': 0, 'victory_points': 0, road_length :0; settlements: 0; cities: 0; 'longest_road': false, 'largest_army': false}
 
-- actions               _> A player object_
+- actions               _> An array that holds all the turn actions to and from the server_
 
-- cards                 _> A player object_
+- cards                 _> A card object_
 
-- round_distribution_cards _> A player object_
+- round_distribution_cards _> A card object_
 
-- trading
+- trading              _> Set to true when settlement placed on a harbour_
   - object      -> { sheep:false, ore:false, lumber:false, brick:false, grain:false, three:false 
 
 ### The Game_state Object ###
@@ -147,9 +147,9 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
 - round_number
   - int      ->  0
 
-- board_setup
+- board_setup                _> Board object _
 
-- dice_values
+- dice_values               _> The two dice values for the turn_
   - array  -> [1,5]
 
 ### The Action Object ###
