@@ -64,8 +64,6 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
             this.trading        = {sheep: false, grain: false, brick: false, lumber: false, ore: false, three: false}  
             this.cards          = new Cards();
             this.round_distribution_cards = new Cards();
-            this.trading        = { sheep:false, ore:false, lumber:false, brick:false, grain:false, three:false };
-
         }
 
 	function Action(){  
