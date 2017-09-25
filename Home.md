@@ -40,22 +40,28 @@ Server logs can be accessed through Heroku using the 'More' dropdown.
 # <a name="workflow">Workflow</a>
 
 Developer:
-1. When making an update create a branch from master. Call it something sensible: eg. `feature/login_screens` or `bugfix/fix_typo_on_tutorial`
-2. Do your development on the new branch you've created
-3. Commit your changes and push the branch up to Github
-    1. Merge the current master into your dev branch so the reviewer doesn't have to resolve any merge conflicts
-4. If you have many commits in the PR, it may be preferable to squash those commits;
-    1. Run `git rebase -i <after-this-commit>`, where after-this-commit is the *earliest* commit you want to go back to, typically the one just before your own work.
-    2. This will then lead to an editor window showing a list of commits; the first line should start with "pick", leave this as is and replace "**pick**" with "**squash**" on the lines after this line.
+When working on anything you should never work in master, first checkout master with `git checkout master` and then create a new branch using `git checkout -b <branch-name>`. Call `<branch-name>` something sensible: eg. `feature/login_screens` or `bugfix/fix_typo_on_tutorial`
+
+When you have finished the work, commit your changes following the commit guide, and then checkout master with `git checkout master` - verify master is up to date with `git pull`, then checkout your work branch again.
+
+To ensure that your changes will apply to the master on github without issue, in your branch run `git rebase master`. This will rewind your changes back to the point where your branch diverged from master and then replay over the top. If everything goes well you can then to a commit squash and push to github for a PR.
+
+**Note:** if you previously pushed your branch to master, after a rebase you may need to force an overwrite with `git push origin <branch-name> -f`
+
+** Squashing your commits**
+
+If you have a great number of commits it can be preferable to squash those commits to make viewing the commit log cleaner and easier to identify large PR's. You can do this locally, and if you are merging a PR on github you can also select "Squash and merge" which is preferable (please clean up the commit messages when you do).
+
+To squash commits locally:
+    1. Run `git rebase -i <after-this-commit>`, where `<after-this-commit>` is the *earliest* commit you want to go back to, typically this will be your first commit on your branch (use `git log --oneline` to easily see commits and hashes).
+    2. This will then lead to an editor window showing a list of commits; the first line should start with "pick", replace "**pick**" with "**squash**" on each line.
     3. When the editor is saved and closed `git` will do its stuff, if there are any issues it will inform you.
-    4. Once complete, you will need to force update your branch with `git push <branch> -f`
-5. Log into Github and create a pull request
-6. Check Travis-CI for any error
+    4. Once complete, you will need to force update your branch with `git push <branch> -f` as this changes the commit history.
 
 Reviewer:
 1. Pull the dev branch to your local copy
 2. Review the code and test it works as expected
-3. Accept the pull request to merge into master
+3. Accept the pull request to merge into master using the "Squash and Merge" option
 4. Delete the merged branch by click on the delete branch button in the PR
 5. Updating master will trigger an automatic deployment
 6. Tag the merge commit with a release number
