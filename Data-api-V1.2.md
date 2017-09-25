@@ -1,4 +1,4 @@
-## Data api V1.1 ##
+## Data api V1.2 ##
 
 https://drive.google.com/open?id=0B1fKre4H6ytGcEFkbGVJSTVrakU
 
