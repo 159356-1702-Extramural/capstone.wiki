@@ -4,13 +4,25 @@ https://drive.google.com/open?id=0B1fKre4H6ytGcEFkbGVJSTVrakU
 
 
 ### Client to Server ###
-There are 2 parts to the data api that transfers from client to server.  The action object is listed in the Server to Client list below.
+There are 2 parts to the data api that transfers from client to server.  The action and card objects are listed in the Server to Client list below but are also available in the Client to Server exchange
 
         function data_package(){  
             this.turn_type  = '';    --> used after arriving at socket redirect package
             this.player     = -1;  --> Player object. (different for each player)
             this.actions    = [];    --> all data used to create the next round
 	}
+	function Action(){  
+            this.action_type    = '';  
+            this.action_result  = 2;
+            this.action_data    = [];   
+            this.boost_cards    = [];  
+	}
+  
+	function Cards(){  
+            this.resource_cards     = {'sheep':0, ...}; // total cards player has for this round
+            this.dev_cards          = {'knight': 0, 'year_of_plenty': 0 ...};   
+            this.victory_pt_cards   = {'library':false, 'longest_road':false...};  
+        }
 
 ### The Data_package object ###
 
@@ -35,7 +47,7 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
 	function data_package(){  
             this.turn_type  = '';    --> used after arriving at socket redirect package
             this.Player     = null;  --> Player object. (different for each player)
-            this.Game_state = [];    --> all data used to create the next round
+            this.Game_state = null;    --> all data used to create the next round
 	}
 
         function Player(){
@@ -46,17 +58,19 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
             this.winner         = boolean;
             this.turn_data      = [];
             this.turn_complete  = boolean 
+            this.color          = null
             this.actions        = [];  
-            this.score          = {total_points: 0, victory_points: 0, longest_road: 0, largest_army: false};
+            this.score          = {total_points: 0, victory_points: 0, road_length: 0, settlements: 0, cities: 0, longest_road: 0, largest_army: false};
             this.trading        = {sheep: false, grain: false, brick: false, lumber: false, ore: false, three: false}  
             this.cards          = new Cards();
-            this.round_distribution_cards = new Cards(); 
+            this.round_distribution_cards = new Cards();
+            this.trading        = { sheep:false, ore:false, lumber:false, brick:false, grain:false, three:false };
 
         }
 
 	function Action(){  
             this.action_type    = '';  
-            this.action_result  = -1;
+            this.action_result  = 2;
             this.action_data    = [];   
             this.boost_cards    = [];  
 	}
@@ -65,7 +79,6 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
             this.resource_cards     = {'sheep':0, ...}; // total cards player has for this round
             this.dev_cards          = {'knight': 0, 'year_of_plenty': 0 ...};   
             this.victory_pt_cards   = {'library':false, 'longest_road':false...};  
-            this.round_distribution = {'sheep':0, ...};  // carries resources distributed for the round (used for display purposes only)  
         }
 
 	function Game_state(){  
@@ -100,15 +113,31 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
 - name
   - string   -> 'Craig'
 
+- socket     _> A socket object_
+
+-winner
+  - boolean  => false
+
+-turn_complete
+  - boolean  => false
+
+-turn_data              _> holds all data for the current turn
+  - array    -> []
+
 - color
   - string   -> '#123456'
 
 - score                 _> all score values for current player
-  - array    -> [{'total_points': 0, 'victory_points': 0, 'longest_road': false, 'largest_army': false}]
+  - object    -> {'total_points': 0, 'victory_points': 0, road_length :0; settlements: 0; cities: 0; 'longest_road': false, 'largest_army': false}
 
-- Action                _> A player object_
+- actions               _> A player object_
 
-- Cards                 _> A player object_
+- cards                 _> A player object_
+
+- round_distribution_cards _> A player object_
+
+- trading
+  - object      -> { sheep:false, ore:false, lumber:false, brick:false, grain:false, three:false 
 
 ### The Game_state Object ###
 
@@ -159,9 +188,6 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
 - victory_pt_cards
   - array     ->  [{'longest_road':true, 'biggest_army: false, }]
 
-- round_distribution  _> purely to show player which cards they receive this turn_
-  - array     ->  [{'sheep':2, 'lumber':0...}];
-
 ### Example ###
 
     /**
@@ -169,8 +195,8 @@ Four are in app/data_api/{files.js} and one is in public/data_api/{file.js} so t
      */
     
     var Data_package = require('../app/shared/data_package.js');
-    var Action = require('../app/shared/action.js');
-    var Cards = require('../app/shared/cards.js');
+    var Action = require('../public/data-api/action.js');
+    var Cards = require('../public/data-api/cards.js');
     
     // Sending turn data to start a game
 
